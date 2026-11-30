@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Five Percent</title>
+<title>Fiscal Knife Edge</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
 <style>
@@ -263,14 +263,14 @@ summary{cursor:pointer;font-weight:700;min-height:44px}
 <body>
 <div class="formbar">
  <span class="code">T1–5%</span>
- <span class="t">The Five Percent · Tax year 2026</span>
+ <span class="t">Fiscal Knife Edge · Tax year 2026</span>
  <span class="x">Unofficial. Not a Canada Revenue Agency form.</span>
 </div>
 
 <nav class="toc" aria-label="Contents">
  <div class="tocbar">
   <button id="tocBtn" type="button" aria-expanded="false" aria-controls="tocMenu"><i></i>Contents</button>
-  <span class="tocnow" id="tocStep">The Five Percent</span>
+  <span class="tocnow" id="tocStep">Fiscal Knife Edge</span>
   <span class="tocof" id="tocLine">18 lines</span>
  </div>
  <div class="tocprog"><i id="tocFill"></i></div>
@@ -281,7 +281,7 @@ summary{cursor:pointer;font-weight:700;min-height:44px}
  <div class="t1head">
   <div class="mk"><i></i><b>A stress test</b><span>Un test de résistance</span></div>
   <div class="cd">T1–5% 2026</div>
-  <h1>The Five Percent</h1>
+  <h1>Fiscal Knife Edge</h1>
   <div class="pb">Unofficial <b>when read</b></div>
  </div>
  <div class="hero wide" style="margin-block:0">
@@ -795,7 +795,7 @@ setInterval(()=>{const s='$'+Math.round((performance.now()-t0)/1000*perSec).toLo
   if(i===cur)return;cur=i;
   links.forEach((a,k)=>{a.classList.toggle('done',k<i);
    if(k===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
-  if(i<0){nowS.textContent='The Five Percent';nowL.textContent=total+' lines';return}
+  if(i<0){nowS.textContent='Fiscal Knife Edge';nowL.textContent=total+' lines';return}
   const r=rows[i];
   nowS.textContent=(groups.find(x=>x.rows.includes(r))||{}).label||'';
   nowL.textContent=r.num?`Line ${r.n} of ${total}`:'Worksheet'};
